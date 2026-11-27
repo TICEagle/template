@@ -1,0 +1,3 @@
+project = "hello"
+files   = ["bin/HELLO.8xp"]
+main    = "HELLO"
